@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0134/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部六
+  hash: sha256:859be96469d41da55102a3ac10450a959c78b164b3aa3213a08844c2a3407181
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0134_WYG_000-1a, image: WYG1256/WYG1256-0529a.png}
+body:
+  text: 鬱洲遺藳别集類五明提要臣等謹案鬱洲遺藳八卷明梁儲撰儲字叔厚號厚齊晚號鬱洲廣東順德人成化戊戌進士官至華蓋殿大學士諡文康事迹具明史本傳是集為其子次挹所編初名鬱洲集香山黃佐為之序後其孫孜官中書舍人從內閣録其奏疏彚入前藳而并刻之釐為十卷名曰鬱洲遺藁即此本也儲厯事三朝當武宗末造盤游無度羣小弄權正杌隉不寧之時乃能與楊廷和等協心輔政齗齗焉屢以口舌相爭集中所載奏疏如武宗自封鎮國公則上疏力阻許給秦王關中閒田為牧地則於草勑時為危言以動聽事遂得寢又請回鑾疏至八九上無非惓惓忠愛之忱雖辭乏華腴而義存規諫亦可見其大節之無愧矣黃佐嘗稱其生平著作多不存藁故集中詩文寥寥無幾體格亦不甚髙蓋非其注意之所在云乾隆四十三年六月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:70ad7229484ae97c92983617634e46bea99a3213b8f391b640a63815fc42f397
+metadata:
+  title: 鬱洲遺稿
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:21:32.839990'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4e0134/KR4e0134_000.txt
+hash: sha256:afa93a729e70cb00c064546fa7cc224267887c334b2fa52c8a64578797f11ad5
